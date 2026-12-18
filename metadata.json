@@ -1,0 +1,6 @@
+{
+  "name": "Personal To-Do",
+  "description": "Multi-user Personal To-Do productivity app with JWT authentication, private task ownership, search/filter/sort, and Node.js + Express + MongoDB backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Personal To-Do</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="login_subtitle">Sign in to access your private personal tasks.</string>
+    <string name="create_account">Create Account</string>
+    <string name="dashboard_title">Dashboard</string>
+    <string name="all_tasks">All Tasks</string>
+    <string name="pending_tasks">Pending Tasks</string>
+    <string name="completed_tasks">Completed Tasks</string>
+    <string name="overdue_tasks">Overdue Tasks</string>
+    <string name="upcoming_tasks">Upcoming Tasks</string>
+    <string name="add_task">Add Task</string>
+    <string name="edit_task">Edit Task</string>
+    <string name="task_details">Task Details</string>
+    <string name="my_profile">My Profile</string>
+    <string name="change_password">Change Password</string>
+    <string name="empty_tasks_title">No tasks yet</string>
+    <string name="empty_tasks_subtitle">Create a private task to organize your day.</string>
+    <string name="delete_confirmation_title">Delete Task</string>
+    <string name="delete_confirmation_body">Are you sure you want to permanently delete this task?</string>
+    <string name="logout">Logout</string>
+    <string name="cancel">Cancel</string>
+</resources>
